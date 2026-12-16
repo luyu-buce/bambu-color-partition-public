@@ -1,0 +1,4 @@
+interface:
+  display_name: "手办结构分件与拓竹混色"
+  short_description: "从原画修整手办曲面，按结构选缝并验证装配、可编辑色块与拓竹混色走线"
+  default_prompt: "用 $bambu-color-partition 对照原画修整手办，按造型、装配和成本选缝，保留可换料色块并复核实际切片。"
